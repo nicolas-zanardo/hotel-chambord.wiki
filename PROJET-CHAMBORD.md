@@ -8,7 +8,8 @@
 L'Hôtel PARIMIS ***** est un hôtel de grand standing venant de s'implanter à Paris il y a un mois.
 Les 3 points forts de l'hôtel résident en ses chambres haut de gamme, la qualité de son restaurant ainsi que de son service spa.
 
-Les objectifs attendus sont :
+**Les objectifs attendus sont :**
+
 * La création d’une nouvelle charte graphique afin de séduire et capter l’attention des clients.
 * La création d’un nouveau site vitrine et des fonctionnalités complémentaires
 
