@@ -28,3 +28,7 @@ Le client ne fournit pas de maquette graphique ou visuels : logo, images, photos
 « carte blanche » sur l’aspect graphique des autres pages. Il ne s'agit pas forcément d'un scénario éloigné d’une situation réelle, il arrive parfois qu’un client commande un site
 à plusieurs prestataires et que son attente repose sur la force de proposition des différentes mises en forme afin qu’il en soit séduit.
 Le site doit être hébergé et mis en ligne pour la présentation du projet.
+
+### **Référencement**
+
+Le référencement et le positionnement d’un site est d’une importance cruciale pour attirer une bonne audience. Les principes et règles de métier pour atteindre cet objectif devront être mis en œuvre dès la conception du portail.
