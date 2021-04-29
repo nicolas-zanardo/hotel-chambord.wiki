@@ -1,4 +1,4 @@
-Dans le fichier webpack.config.js
+Dans le fichier webpack.config.js qui se trouve dans la racine du projet
 ```javascript
         new HtmlWebpackPlugin({
             filename: "acces.html",
